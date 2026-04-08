@@ -1,6 +1,6 @@
-# @pyusstudio/pqc (Open PQC Hybrid)
+# @pyusstudio/pqc-hybrid (Open PQC Hybrid)
 
-`@pyusstudio/pqc` is a developer-friendly, production-ready, Node.js-native library providing Post-Quantum Cryptography (PQC) integrated seamlessly with proven traditional classical algorithms into unified **Hybrid Cryptography** methods.
+`@pyusstudio/pqc-hybrid` is a developer-friendly, production-ready, Node.js-native library providing Post-Quantum Cryptography (PQC) integrated seamlessly with proven traditional classical algorithms into unified **Hybrid Cryptography** methods.
 
 As NIST FIPS 203, 204, and 205 dictate, the future is Post-Quantum. However, to hedge against theoretical mathematical vulnerabilities in brand-new algorithms, a "Defense-in-Depth" Hybrid Cryptography approach ensures that communication and authenticated data remain secure as long as *at least one* algorithm (either classical or PQC) remains unbroken. 
 
@@ -23,7 +23,7 @@ Based on extensive industry research focusing on computational latency, memory o
 ## Installation
 
 ```bash
-npm install @pyusstudio/pqc
+npm install @pyusstudio/pqc-hybrid
 ```
 
 ## Quick Start
@@ -35,7 +35,7 @@ import {
   generateHybridSigKeyPair, 
   signHybrid, 
   verifyHybrid 
-} from '@pyusstudio/pqc';
+} from '@pyusstudio/pqc-hybrid';
 
 // 1. Authenticated Encryption via Hybrid KEM
 (async () => {

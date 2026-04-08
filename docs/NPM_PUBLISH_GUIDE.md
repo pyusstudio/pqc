@@ -10,8 +10,8 @@ Ensure your `package.json` contains these critical blocks:
 
 ```json
 {
-  "name": "@pyusstudio/pqc",
-  "version": "1.0.0",
+  "name": "@pyusstudio/pqc-hybrid",
+  "version": "1.0.1",
   "description": "Production-ready Post-Quantum & Classical Hybrid cryptography library for Node.js",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -36,7 +36,7 @@ Ensure your `package.json` contains these critical blocks:
     "hybrid"
   ],
   "author": "pyusstudio <https://www.npmjs.com/~pyusstudio>",
-  "license": "MIT"
+  "license": "Apache-2.0"
 }
 ```
 
@@ -80,4 +80,4 @@ With the package compiled, tests passing, and the semantic version mapped smooth
 npm publish --access public
 ```
 
-Congratulations! `@pyusstudio/pqc` can now be downloaded natively across thousands of development machines globally via `npm i @pyusstudio/pqc`.
+Congratulations! `@pyusstudio/pqc-hybrid` can now be downloaded natively across thousands of development machines globally via `npm i @pyusstudio/pqc-hybrid`.
